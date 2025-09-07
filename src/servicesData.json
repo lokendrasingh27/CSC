@@ -1,0 +1,41 @@
+{
+  "services": [
+    {
+      "serviceName": "Samagra ID2",
+      "description": "Samagra ID registration, update, and correction.",
+      "documents": ["Aadhaar Card", "Family Details"],
+      "image": "/images/SamagraID.png"
+    },
+    {
+      "serviceName": "Gumasta",
+      "description": "Shop & Establishment registration services.",
+      "documents": ["Aadhaar Card", "Shop Photo", "Address Proof"],
+      "image": "/images/Gumasta.jpeg"
+    },
+    {
+      "serviceName": "Food Licence",
+      "description": "Food business licence registration for 1 to 5 years based on requirement.",
+      "documents": [
+        "Gumasta",
+        "Aadhar Card",
+        "PAN Card",
+        "Photo",
+        "Email ID",
+        "Mobile No"
+      ],
+      "image": "/images/food.jpeg"
+    },
+    {
+      "serviceName": "Ration Card",
+      "description": "Government ration card registration for eligible families.",
+      "documents": [
+        "Samagra ID",
+        "Aadhar Card",
+        "Voter ID",
+        "Passport Size Photo",
+        "House with Family Photo"
+      ],
+      "image": "/images/ration.jpeg"
+    }
+  ]
+}

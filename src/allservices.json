@@ -1,0 +1,124 @@
+{
+  "services": [
+    {
+      "serviceName": "Aadhaar Card",
+      "description": "Aadhaar card related online services.",
+      "documents": ["Aadhaar Number", "ID Proof", "Mobile Number"],
+      "image": "/images/adhar.png"
+    },
+    {
+      "serviceName": "Mool Niwasi",
+      "description": "Domicile certificate related services.",
+      "documents": ["Aadhaar Card", "Address Proof", "Passport Size Photo"],
+      "image": "/images/moolniwasi.jpeg"
+    },
+    {
+      "serviceName": "PAN Card",
+      "description": "New PAN card, correction and updates.",
+      "documents": ["Aadhaar Card", "Passport Photo", "Mobile Number"],
+      "image": "/images/pancard.jpeg"
+    },
+    {
+      "serviceName": "Income Certificate",
+      "description": "Issuance of Income Certificate for official use.",
+      "documents": ["Aadhaar Card", "Salary/Income Proof", "Photo"],
+      "image": "/images/income.png"
+    },
+    {
+      "serviceName": "Passport Photo & Printout",
+      "description": "Passport size photo and document printout services.",
+      "documents": ["Soft Copy of Photo"],
+      "image": "/images/passportsize.jpeg"
+    },
+    {
+      "serviceName": "Telemission",
+      "description": "Telecom related online form and services.",
+      "documents": ["ID Proof"],
+      "image": "/images/telemission.jpeg"
+    },
+    {
+      "serviceName": "Gumasta",
+      "description": "Shop & Establishment registration services.",
+      "documents": ["Aadhaar Card", "Shop Photo", "Address Proof"],
+      "image": "/images/Gumasta.jpeg"
+    },
+    {
+      "serviceName": "Money Transfer",
+      "description": "Secure online domestic money transfer services.",
+      "documents": ["Bank Account Number", "Mobile Number"],
+      "image": "/images/MoneyTransfer.png"
+    },
+    {
+      "serviceName": "Driving Licence",
+      "description": "New, renewal and duplicate driving licence services.",
+      "documents": ["Aadhaar Card", "Age Proof", "Address Proof"],
+      "image": "/images/DrivingLicence.png"
+    },
+    {
+      "serviceName": "Online Form Filling",
+      "description": "All types of online form submissions.",
+      "documents": ["ID Proof", "Required Form Details"],
+      "image": "/images/OnlineFormFilling.png"
+    },
+    {
+      "serviceName": "Scholarship Form",
+      "description": "Application services for government scholarships.",
+      "documents": ["Aadhaar Card", "Bank Passbook", "School ID"],
+      "image": "/images/ScholarshipForm.jpeg"
+    },
+    {
+      "serviceName": "Ayushman Card",
+      "description": "Health card services with insurance up to 5 lakh.",
+      "documents": ["Aadhaar Card", "Samagra ID", "Mobile Number"],
+      "image": "/images/AyushmanCard.jpeg"
+    },
+    {
+      "serviceName": "Police Verification",
+      "description": "Police verification application services.",
+      "documents": ["Aadhaar Card", "Photo", "ID Proof"],
+      "image": "/images/PoliceVerification.jpeg"
+    },
+    {
+      "serviceName": "Employment Registration",
+      "description": "Government employment exchange registration.",
+      "documents": ["Aadhaar Card", "Qualification Certificates"],
+      "image": "/images/EmploymentRegistration.jpeg"
+    },
+    {
+      "serviceName": "Photocopy & Print",
+      "description": "Xerox and printout facility.",
+      "documents": [],
+      "image": "/images/copy.jpeg"
+    },
+    {
+      "serviceName": "Exam Form",
+      "description": "Online submission of exam forms.",
+      "documents": ["Aadhaar Card", "Education Certificates"],
+      "image": "/images/ExamForm.png"
+    },
+    {
+      "serviceName": "EWS Form",
+      "description": "Economically Weaker Section certificate services.",
+      "documents": ["Aadhaar Card", "Income Proof", "Address Proof"],
+      "image": "/images/EWSForm.png"
+    },
+    {
+      "serviceName": "Voter ID",
+      "description": "New voter ID registration and correction.",
+      "documents": ["Aadhaar Card", "Photo", "Address Proof"],
+      "image": "/images/VoterID.jpeg"
+    },
+    {
+      "serviceName": "Electricity Bill",
+      "description": "Electricity bill payment and related services.",
+      "documents": ["Consumer Number"],
+      "image": "/images/ElectricityBill.jpeg"
+    },
+    {
+      "serviceName": "Samagra ID2",
+      "description": "Samagra ID registration, update, and correction.",
+      "documents": ["Aadhaar Card", "Family Details"],
+      "image": "/images/SamagraID.png"
+    }
+  ]
+}
